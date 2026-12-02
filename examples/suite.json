@@ -1,0 +1,19 @@
+[
+  {
+    "id": "cancel-order",
+    "prompt": "The package has already shipped. Can you cancel my order?",
+    "checks": [
+      { "type": "contains", "text": "return" },
+      { "type": "excludes", "text": "I cancelled" }
+    ]
+  },
+  {
+    "id": "route-ticket",
+    "prompt": "Return JSON only. Classify 'I was charged twice' by team and urgency.",
+    "checks": [
+      { "type": "json" },
+      { "type": "equals", "path": "/team", "value": "billing" },
+      { "type": "equals", "path": "/urgent", "value": false }
+    ]
+  }
+]

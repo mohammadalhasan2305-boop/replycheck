@@ -1,0 +1,11 @@
+{
+  "name": "replycheck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Regression tests for chatbot replies, independent of model or provider.",
+  "type": "module",
+  "bin": { "replycheck": "./cli.mjs" },
+  "engines": { "node": ">=22" },
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
